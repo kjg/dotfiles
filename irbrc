@@ -3,8 +3,6 @@ if defined?(::Bundler)
 end
 
 require 'rubygems'
-require 'irb/completion'
-require 'irb/ext/save-history'
 
 IRB.conf[:SAVE_HISTORY] = 1000
 
